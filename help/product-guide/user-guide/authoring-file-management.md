@@ -22,9 +22,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 43e3af5a6d753e6124acf1d56e99497f6b9c4cd9
+source-git-commit: 042d1c46026ea8994a2b639f64b1dc2bde344cd4
 workflow-type: tm+mt
-source-wordcount: '3598'
+source-wordcount: '3550'
 ht-degree: 0%
 ---
 # Dateien und Ordner verwalten {#id2116G0L08XA}
@@ -41,12 +41,12 @@ In diesem Abschnitt wird erläutert, wie Adobe Experience Manager Guides mit gru
 
 **Wenn der Dateiname auf einem UUID-Muster basiert**
 
-- *Wenn die Datei mit demselben Namen nicht im Zielordner vorhanden ist*: Es wird eine neue Kopie der Datei erstellt und ihr wird am neuen Speicherort ebenfalls eine neue UUID zugewiesen. Hier ist der Dateiname mit der UUID identisch.
+- *Wenn die Datei mit demselben Namen nicht im Zielordner vorhanden ist*: Es wird eine neue Kopie der Datei erstellt und ihr wird außerdem eine neue UUID am neuen Speicherort zugewiesen. Hier ist der Dateiname mit der UUID identisch.
 - *Wenn die Datei mit demselben Namen bereits im Zielordner vorhanden ist*: Es wird eine neue Kopie der Datei erstellt und ihr wird außerdem eine neue UUID zugewiesen. Der Dateiname ist mit der UUID identisch.
 
 ## Ordner kopieren und einfügen
 
-**Kopieren Sie den Ordner und fügen Sie ihn am selben Speicherort ein**
+**Ordner am selben Speicherort kopieren und einfügen**
 
 - *Der Ordner enthält Dateien mit für Menschen lesbaren Dateinamen*: Eine neue Kopie des Ordners wird mit dem Suffix \(wie ordnername0\) erstellt. Eine neue UUID wird auch den Dateien im Ordner zugewiesen. Die Dateinamen ändern sich jedoch nicht.
 
@@ -55,9 +55,9 @@ In diesem Abschnitt wird erläutert, wie Adobe Experience Manager Guides mit gru
 
 **Kopieren und Einfügen des Ordners an einem anderen Speicherort**
 
-- *Der Ordner enthält Dateien mit für Menschen lesbaren Dateinamen*: Es wird eine neue Kopie des Ordners erstellt und allen Dateien im Ordner am neuen Speicherort wird auch eine neue UUID zugewiesen. Hier gibt es keine Änderung am Ordner oder an den Dateinamen.
+- *Der Ordner enthält Dateien mit für Menschen lesbaren Dateinamen*: Es wird eine neue Kopie des Ordners erstellt und allen Dateien im Ordner am neuen Speicherort wird ebenfalls eine neue UUID zugewiesen. Hier gibt es keine Änderung am Ordner oder an den Dateinamen.
 
-- *Der Ordner enthält Dateien mit Dateinamen, die auf einem UUID-Muster basieren*: Eine neue Kopie des Ordners wird mit demselben Namen wie der ursprüngliche Ordner erstellt. Eine neue UUID wird auch allen Dateien im neuen Ordner zugewiesen. Die Dateinamen werden ebenfalls geändert. Die Dateinamen entsprechen der neuen UUID.
+- *Der Ordner enthält Dateien mit Dateinamen, die auf einem UUID-Muster basieren*: Es wird eine neue Kopie des Ordners mit demselben Namen wie der ursprüngliche Ordner erstellt. Eine neue UUID wird auch allen Dateien im neuen Ordner zugewiesen. Die Dateinamen werden ebenfalls geändert. Die Dateinamen entsprechen der neuen UUID.
 
 **Erfolgsmeldung und Benachrichtigung**
 
@@ -74,31 +74,30 @@ Nach Abschluss des Vorgangs wird eine Erfolgs- oder Fehlerbenachrichtigung ausge
 
 **Drag-and-Drop mit menschenlesbaren Dateinamen**
 
-- *Drag-and-Drop an derselben Position*: Sie haben die Möglichkeit, **vorhandene Datei(en) zu überschreiben**, **beide Datei(en) beibehalten**.
+- *Am selben Speicherort ziehen und ablegen*: Sie haben die Möglichkeit, **vorhandene Datei(en) zu überschreiben**, **Beide Dateien beibehalten\(s)**.
 
   ![](images/uuid-human-readable-drag-drop-same-location.PNG){width="650" align="center"}
 
-  Wenn Sie die Option **Vorhandene Datei(en) überschreiben** auswählen, ersetzt die hochgeladene Datei die aktuelle Arbeitsversion der vorhandenen Datei am ursprünglichen Speicherort. Die UUID wird nicht erstellt oder geändert.
+  Wenn Sie die Option **Vorhandene Datei(en) überschreiben\(s)** auswählen, ersetzt die hochgeladene Datei die aktuelle Arbeitsversion der vorhandenen Datei am ursprünglichen Speicherort. Die UUID wird nicht erstellt oder geändert.
 
-  Wenn Sie die Option **Beide Dateien beibehalten\(s\)** wählen, wird eine neue Kopie der Datei mit dem Suffix \(wie filename0.extension\) erstellt. Der neu kopierten Datei wird auch eine neue UUID zugewiesen.
-
-  Mit der Option Vorhandene Datei(en) überschreiben wird, wenn Sie die Option wählen, eine Version aus der vorhandenen Arbeitskopie zu erstellen, auch eine neue Version aus der Arbeitskopie des Dokuments erstellt.
+  Wenn Sie die Option **Beide Dateien beibehalten\(s)** wählen, wird eine neue Kopie der Datei mit dem Suffix \(wie filename0.extension\) erstellt. Der neu kopierten Datei wird auch eine neue UUID zugewiesen.
 
   >[!NOTE]
   >
-  > **Neue Version für hochgeladene Datei erstellen** muss die Funktion von Ihrem Administrator aktiviert werden. Wenn diese Funktion aktiviert ist, wird eine neue Version für die hochgeladene Datei erstellt. Wenn die Option deaktiviert ist, wird keine Version der hochgeladenen Datei erstellt. Weitere Informationen finden Sie *Abschnitt „Neue Version für hochgeladene Datei erstellen* im Abschnitt Installieren und Konfigurieren von Adobe Experience Manager Guides as a Cloud Service.
+  ><i>Hinweis: Für die hochgeladene Datei wird eine neue Version erstellt.</i> Diese Meldung wird angezeigt, wenn Ihr Administrator die Funktion **Neue Version für hochgeladene Datei erstellen (create.ver.new.content)** aktiviert. Wenn diese Funktion aktiviert ist, wird eine neue Version für die hochgeladene Datei erstellt. Weitere Informationen finden Sie im Abschnitt [Neue Version für hochgeladene Datei erstellen](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) im Artikel zur Versionsverwaltung.
+
 
   Wenn eine Datei bereits von einem anderen Benutzer auf Bearbeitungen überprüft wurde und Sie versuchen, die vorhandene Datei hochzuladen und zu überschreiben, schlägt dies fehl und zeigt einen Fehler an.
 
   >[!NOTE]
   >
-  >Die **Ausgecheckte Datei beim Hochladen überschreiben** muss von Ihrem Administrator deaktiviert werden. Wenn diese Funktion aktiviert ist, können Sie ausgecheckte Dateien überschreiben. Wenn die Funktion nicht aktiviert ist, wird verhindert, dass eine ausgecheckte Datei überschrieben wird. Weitere Informationen finden Sie *Abschnitt „Ausgecheckte Datei beim Hochladen überschreiben* im Abschnitt Installieren und Konfigurieren von Adobe Experience Manager Guides as a Cloud Service.
+  >Die Funktion **Ausgecheckte Datei beim Hochladen überschreiben** muss von Ihrem Administrator deaktiviert werden. Wenn diese Funktion aktiviert ist, können Sie ausgecheckte Dateien überschreiben. Wenn die Funktion nicht aktiviert ist, wird verhindert, dass eine ausgecheckte Datei überschrieben wird. Weitere Details finden Sie im Abschnitt [Ausgecheckte Datei beim Hochladen überschreiben](../install-conf-guide/version-management.md#overwrite-checked-out-file-on-upload) im Artikel zur Versionsverwaltung.
 
 
-- *Dateien per Drag-and-Drop an einen anderen Speicherort ziehen*: Es wird eine neue Kopie der Datei erstellt und ihr wird auch eine neue UUID am neuen Speicherort zugewiesen. Hier entspricht der Dateiname dem ursprünglichen Dateinamen.
+- *Dateien per Drag-and-Drop an einen anderen Speicherort verschieben*: Es wird eine neue Kopie der Datei erstellt und ihr wird außerdem am neuen Speicherort eine neue UUID zugewiesen. Hier entspricht der Dateiname dem ursprünglichen Dateinamen.
 
 
-**Drag-and-Drop mit Dateinamen, die auf einem UUID-Muster basieren**
+**Drag-and-Drop mit Dateinamen basierend auf einem UUID-Muster**
 
 *Datei per Drag-and-Drop am selben Speicherort ablegen*: Sie haben die Möglichkeit, **vorhandene Datei(en) zu überschreiben**.
 
@@ -106,18 +105,18 @@ Nach Abschluss des Vorgangs wird eine Erfolgs- oder Fehlerbenachrichtigung ausge
 
 Wenn die Datei überschrieben wird, gibt es keine Änderung am Dateinamen oder an der UUID.
 
-**Neue Version für hochgeladene Datei erstellen** muss die Funktion von Ihrem Administrator aktiviert werden. Wenn diese Funktion aktiviert ist, wird eine neue Version für die hochgeladene Datei erstellt. Wenn die Option deaktiviert ist, wird keine Version der hochgeladenen Datei erstellt. Weitere Informationen finden Sie *Abschnitt „Neue Version für hochgeladene Datei erstellen* im Abschnitt Installieren und Konfigurieren von Adobe Experience Manager Guides as a Cloud Service.
+><i>Hinweis: Für die hochgeladene Datei wird eine neue Version erstellt.</i> Diese Meldung wird angezeigt, wenn Ihr Administrator die Funktion **Neue Version für hochgeladene Datei erstellen (create.ver.new.content)** aktiviert. Wenn diese Funktion aktiviert ist, wird eine neue Version für die hochgeladene Datei erstellt. Weitere Informationen finden Sie im Abschnitt [Neue Version für hochgeladene Datei erstellen](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) im Artikel zur Versionsverwaltung.
 
 
-*Datei per Drag-and-Drop an einen anderen Speicherort ziehen*: Sie haben die Möglichkeit, **vorhandene Datei(en) zu überschreiben**, **Datei(en) an einen neuen Speicherort zu verschieben**.
+*Datei per Drag-and-Drop an einem anderen Speicherort ablegen*: Sie haben die Möglichkeit, **vorhandene Datei(en) zu überschreiben**, **Datei(en) an einen neuen Speicherort zu verschieben**.
 
 ![](images/uuid-drag-drop-different-location.PNG){width="650" align="center"}
 
-Wenn Sie die Option **Vorhandene Datei(en) überschreiben** auswählen, ersetzt die hochgeladene Datei die vorhandene Datei am ursprünglichen Speicherort. Die UUID wird nicht erstellt oder geändert.
+Wenn Sie die Option **Vorhandene Datei(en) überschreiben\(s)** auswählen, ersetzt die hochgeladene Datei die vorhandene Datei am ursprünglichen Speicherort. Die UUID wird nicht erstellt oder geändert.
 
-Wenn Sie die Option **Datei(en) an neuen Speicherort verschieben** auswählen, wird die vorhandene Datei an den aktuellen Speicherort verschoben und dann mit der hochgeladenen Datei überschrieben. Durch das Verschieben einer Datei an den neuen Speicherort werden keine vorhandenen Verweise von oder auf die Datei beschädigt.
+Wenn Sie die Option **Datei(en) an einen neuen Speicherort** verschieben wählen, wird die vorhandene Datei an den aktuellen Speicherort verschoben und dann mit der hochgeladenen Datei überschrieben. Durch das Verschieben einer Datei an den neuen Speicherort werden keine vorhandenen Verweise von oder auf die Datei beschädigt.
 
-Wenn Sie beim Ersetzen oder Verschieben der Dateien die Option zum Erstellen einer Version aus der vorhandenen Kopie auswählen, wird eine neue Version aus der Arbeitskopie des Dokuments erstellt. Die neue Datei wird entweder am vorhandenen Speicherort ersetzt oder an den neuen Speicherort verschoben.
+><i>Hinweis: Für die hochgeladene Datei wird eine neue Version erstellt.</i> Diese Meldung wird angezeigt, wenn Ihr Administrator die Funktion **Neue Version für hochgeladene Datei erstellen (create.ver.new.content)** aktiviert. Wenn diese Funktion aktiviert ist, wird eine neue Version für die hochgeladene Datei erstellt. Weitere Informationen finden Sie im Abschnitt [Neue Version für hochgeladene Datei erstellen](../install-conf-guide/version-management.md#create-new-version-for-uploaded-file) im Artikel zur Versionsverwaltung.
 
 ## Dateien stapelweise verschieben {#move-files-bulk}
 
@@ -146,9 +145,9 @@ Beachten Sie die folgenden Punkte, bevor Sie den Batch-Prozess ausführen:
 
 Um Dateien stapelweise zu verschieben, führen Sie die folgenden Schritte aus:
 
-1. Klicken Sie oben auf das Adobe Experience Manager-Logo und anschließend auf **Tools**.
-1. Wählen Sie **Guides** aus der Liste der Tools aus.
-1. Wählen Sie die **Tool für Massenverschiebung** aus.
+1. Klicken Sie oben auf das Adobe Experience Manager-Logo in Select und wählen Sie **Tools**.
+1. Select **Handbücher** aus der Liste der Tools.
+1. Select die Kachel **Tool für Massenverschiebungen**.
 1. Die Seite mit dem Tool für die Massenverschiebung wird je nach Einrichtung angezeigt. Geben Sie die folgenden Details auf der Seite **Tool für die Massenverschiebung** an:
 
    <details>
@@ -159,32 +158,32 @@ Um Dateien stapelweise zu verschieben, führen Sie die folgenden Schritte aus:
 
    >[!TIP]
    >
-   > Auswahl <img src="images/info-icon.svg" width="25"> in der Nähe eines beliebigen Felds, um weitere Details dazu anzuzeigen.
+   > Auswahl <img src="images/info-icon.svg" width="25"> in der Nähe eines beliebigen Felds, um weitere Details anzuzeigen.
 
 
-   - **Suffix zu doppelten Ordnern hinzufügen**: Wenn Sie Ordner mit demselben Namen verschieben, müssen Sie diese Option auswählen. Im vorherigen Screenshot enthält beispielsweise der Pfad **Source** den Namen der zu verschiebenden Ordner. Der Ordner mit dem Namen „Topic“ ist an zwei verschiedenen Stellen vorhanden - Test-A und Test-B. Wenn Sie diese Option auswählen, werden die Ordner erfolgreich verschoben. Der erste verschobene Ordner erhält den Namen „topic“, der zweite den Namen „topic0“. Der Verschiebungsvorgang fügt den Ordnern mit demselben Namen ein Suffix in der sequenziellen Reihe \(0, 1, 2 usw.) hinzu.
+   - **Suffix zu doppelten Ordnern hinzufügen**: Wenn Sie Ordner mit demselben Namen verschieben, müssen Sie diese Option auswählen. Im vorherigen Screenshot enthält beispielsweise der **Source-Pfad** den Namen der zu verschiebenden Ordner. Der Ordner mit dem Namen „Topic“ ist an zwei verschiedenen Stellen vorhanden - Test-A und Test-B. Wenn Sie diese Option auswählen, werden die Ordner erfolgreich verschoben. Der erste verschobene Ordner erhält den Namen „topic“, der zweite den Namen „topic0“. Der Verschiebungsvorgang fügt den Ordnern mit demselben Namen ein Suffix in der sequenziellen Reihe \(0, 1, 2 usw.) hinzu.
 
      Wenn Sie Ordner mit demselben Namen verschieben, ohne diese Option auszuwählen, wird der Vorgang mit einer Nachricht abgebrochen.
 
-   - **Source-Pfad(e**: Geben Sie den Speicherort der Ordner an, die Sie verschieben möchten.
+   - **Source-Pfad(e)**: Geben Sie den Speicherort der Ordner an, die Sie verschieben möchten.
 
-     - Wählen Sie **Ordner durchsuchen**  <img src="images/browse-folder-icon.svg" width="25"> das Dialogfeld **Pfad auswählen** öffnen. Wählen Sie die zu verschiebenden Ordner aus und klicken Sie auf **Auswählen**, um den Vorgang abzuschließen. Sie können mehrere Ordner auswählen, die sich an verschiedenen Stellen im Pfad-Browser befinden. Der Pfad der ausgewählten Ordner wird beibehalten, sodass Sie sie beim erneuten Öffnen des Dialogfelds einfach überprüfen oder ändern können.
+     - Select **Ordner durchsuchen**  <img src="images/browse-folder-icon.svg" width="25">, um das Dialogfeld **Select-Pfad** zu öffnen. Select : Die Ordner, die Sie verschieben möchten, und **Select** auswählen, um den Vorgang abzuschließen. Sie können mehrere Ordner auswählen, die sich an verschiedenen Stellen im Pfad-Browser befinden. Der Pfad der ausgewählten Ordner wird beibehalten, sodass Sie sie beim erneuten Öffnen des Dialogfelds einfach überprüfen oder ändern können.
 
      - Sie können auch den Quellspeicherort eingeben oder kopieren und einfügen. Drücken Sie die Eingabetaste , um den Ordner zur Liste hinzuzufügen.
 
        Die ausgewählten Ordner werden zusammen mit ihrem Pfad aufgelistet. Bewegen Sie den Mauszeiger über das Ordner-Tag, um den vollständigen Pfad anzuzeigen.
-     - Sie können auch einen beliebigen Ordner entfernen, indem Sie auf **Entfernen** klicken <img src="images/remove-folder.svg" width="25"> in der Nähe des Ordners.
+     - Sie können auch einen beliebigen Ordner entfernen, indem Sie **Entfernen** auswählen <img src="images/remove-folder.svg" width="25"> neben dem Ordner.
 
 
    - **Zielpfad**: Geben Sie den Speicherort an, an den Sie die Quellordner verschieben möchten.
 
-     - Wählen Sie **Ordner durchsuchen** <img src="images/browse-folder-icon.svg" width="25">, um das Dialogfeld „Datei durchsuchen“ zu öffnen. Wählen Sie den Speicherort aus, an den Sie die Quellordner verschieben möchten. und wählen Sie aus, um den Prozess abzuschließen.
+     - Select **Ordner durchsuchen** <img src="images/browse-folder-icon.svg" width="25">, um das Dialogfeld „Datei durchsuchen“ zu öffnen. Select : Der Speicherort, an den Sie die Quellordner verschieben möchten. und Select auswählen, um den Vorgang abzuschließen.
      - Sie können den Zielpfad auch eingeben oder kopieren und einfügen.
 
      Der ausgewählte Ordner wird zusammen mit seinem Pfad im Textfeld angezeigt.
 
 
-   - Wählen Sie **Massenverschiebung** aus.
+   - Select **Massenverschiebung**.
 
      Das System beginnt mit dem Verschieben von Dateien vom Quell- zum Zielspeicherort. Nach Abschluss des Vorgangs wird rechts auf der Seite eine Zusammenfassung des Verschiebevorgangs angezeigt.
 
@@ -200,39 +199,39 @@ Um Dateien stapelweise zu verschieben, führen Sie die folgenden Schritte aus:
 
    >[!TIP]
    >
-   > Auswahl <img src="images/info-icon.svg" width="25"> in der Nähe eines beliebigen Felds, um weitere Details dazu anzuzeigen.
+   > Auswahl <img src="images/info-icon.svg" width="25"> in der Nähe eines beliebigen Felds, um weitere Details anzuzeigen.
 
-   - **Stapelgröße**: Geben Sie die Anzahl der Dateien an, die in einem Stapel verschoben werden sollen. Die Standardwerte von 50 Dateien.
+   - **Batch-Größe**: Geben Sie die Anzahl der Dateien an, die in einen einzelnen Batch verschoben werden sollen. Die Standardwerte von 50 Dateien.
    - **Ruheintervall (Sekunden)**: Geben Sie die Zeit in Sekunden an, die der Prozess warten soll, bevor der nächste Batch gestartet wird. Während dieses Ruhezeitintervalls werden die Verweise auf und von den verschobenen Dateien vom System korrigiert. Das standardmäßige Schlafintervall beträgt 60 Sekunden.
 
 
-   - **Suffix zu doppelten Ordnern hinzufügen**: Wenn Sie Ordner mit demselben Namen verschieben, müssen Sie diese Option auswählen. Beispielsweise enthält im vorherigen Screenshot der **Source-Pfad** den Namen der zu verschiebenden Ordner. Der Ordner mit dem Namen „Topic“ ist an zwei verschiedenen Stellen vorhanden - Test-A und Test-B. Wenn Sie diese Option auswählen, werden die Ordner erfolgreich verschoben. Der erste verschobene Ordner erhält den Namen „topic“, der zweite den Namen „topic0“. Der Verschiebungsvorgang fügt den Ordnern mit demselben Namen ein Suffix in der sequenziellen Reihe \(0, 1, 2 usw.) hinzu.
+   - **Suffix zu doppelten Ordnern hinzufügen**: Wenn Sie Ordner mit demselben Namen verschieben, müssen Sie diese Option auswählen. Im vorherigen Screenshot enthält beispielsweise der **Source-Pfad** den Namen der zu verschiebenden Ordner. Der Ordner mit dem Namen „Topic“ ist an zwei verschiedenen Stellen vorhanden - Test-A und Test-B. Wenn Sie diese Option auswählen, werden die Ordner erfolgreich verschoben. Der erste verschobene Ordner erhält den Namen „topic“, der zweite den Namen „topic0“. Der Verschiebungsvorgang fügt den Ordnern mit demselben Namen ein Suffix in der sequenziellen Reihe \(0, 1, 2 usw.) hinzu.
 
      Wenn Sie Ordner mit demselben Namen verschieben, ohne diese Option auszuwählen, wird der Vorgang mit einer Nachricht abgebrochen.
 
-   - **Aktualisieren der Verweise ausgecheckter Dateien**: Wenn Sie Ordner verschieben, die ausgecheckte Dateien enthalten, wird empfohlen, diese Option auszuwählen. Wenn Sie diese Option auswählen, werden alle Dateien, die ausgecheckt wurden, gespeichert und mit einer neuen Revision eingecheckt. Diese neue Revision wird dann an den Zielspeicherort verschoben.
+   - **Verweise ausgecheckter Dateien aktualisieren**: Wenn Sie Ordner verschieben, die ausgecheckte Dateien enthalten, wird empfohlen, diese Option auszuwählen. Wenn Sie diese Option auswählen, werden alle Dateien, die ausgecheckt wurden, gespeichert und mit einer neuen Revision eingecheckt. Diese neue Revision wird dann an den Zielspeicherort verschoben.
 
      Wenn Sie diese Option nicht auswählen, werden die ausgecheckten Dateien im selben ausgecheckten Status in den Zielordner verschoben. In diesem sich bewegenden Prozess kann es jedoch zu Datenverlust kommen.
 
 
-   - **Source-Pfad(e**: Geben Sie den Speicherort der Ordner an, die Sie verschieben möchten.
+   - **Source-Pfad(e)**: Geben Sie den Speicherort der Ordner an, die Sie verschieben möchten.
 
-     - Wählen Sie **Ordner durchsuchen**  <img src="images/browse-folder-icon.svg" width="25"> das Dialogfeld **Pfad auswählen** öffnen. Wählen Sie die zu verschiebenden Ordner aus und klicken Sie auf **Auswählen**, um den Vorgang abzuschließen. Sie können mehrere Ordner auswählen, die sich an verschiedenen Stellen im Pfad-Browser befinden. Der Pfad der ausgewählten Ordner wird beibehalten, sodass Sie sie beim erneuten Öffnen des Dialogfelds einfach überprüfen oder ändern können.
+     - Select **Ordner durchsuchen**  <img src="images/browse-folder-icon.svg" width="25">, um das Dialogfeld **Select-Pfad** zu öffnen. Select : Die Ordner, die Sie verschieben möchten, und **Select** auswählen, um den Vorgang abzuschließen. Sie können mehrere Ordner auswählen, die sich an verschiedenen Stellen im Pfad-Browser befinden. Der Pfad der ausgewählten Ordner wird beibehalten, sodass Sie sie beim erneuten Öffnen des Dialogfelds einfach überprüfen oder ändern können.
 
      - Sie können auch den Quellspeicherort eingeben oder kopieren und einfügen. Drücken Sie die Eingabetaste , um den Ordner zur Liste hinzuzufügen.
 
        Die ausgewählten Ordner werden zusammen mit ihrem Pfad aufgelistet. Bewegen Sie den Mauszeiger über das Ordner-Tag, um den vollständigen Pfad anzuzeigen.
-     - Sie können auch einen beliebigen Ordner entfernen, indem Sie auf **Entfernen** klicken <img src="images/remove-folder.svg" width="25"> in der Nähe des Ordners.
+     - Sie können auch einen beliebigen Ordner entfernen, indem Sie **Entfernen** auswählen <img src="images/remove-folder.svg" width="25"> neben dem Ordner.
 
 
    - **Zielpfad**: Geben Sie den Speicherort an, an den Sie die Quellordner verschieben möchten.
 
-     - Wählen Sie **Ordner durchsuchen** <img src="images/browse-folder-icon.svg" width="25">, um das Dialogfeld „Datei durchsuchen“ zu öffnen. Wählen Sie den Speicherort aus, an den Sie die Quellordner verschieben möchten. und wählen Sie aus, um den Prozess abzuschließen.
+     - Select **Ordner durchsuchen** <img src="images/browse-folder-icon.svg" width="25">, um das Dialogfeld „Datei durchsuchen“ zu öffnen. Select : Der Speicherort, an den Sie die Quellordner verschieben möchten. und Select auswählen, um den Vorgang abzuschließen.
      - Sie können den Zielpfad auch eingeben oder kopieren und einfügen.
 
        Der ausgewählte Ordner wird zusammen mit seinem Pfad im Textfeld angezeigt.
 
-   - Wählen Sie **Massenverschiebung** aus.
+   - Select **Massenverschiebung**.
 
      Das System beginnt mit dem Verschieben von Dateien vom Quell- zum Zielspeicherort. Nach Abschluss des Vorgangs wird rechts auf der Seite eine Zusammenfassung des Verschiebevorgangs angezeigt.
      ![](images/bulk-move-summary-non-uuid.png){width="650" align="center"}
@@ -244,19 +243,19 @@ Standardmäßig erkennt Adobe Experience Manager keine DITA-Inhalte und bietet d
 
 >[!NOTE]
 >
->Ihre bzw. Ihr Systemadmin kann die Suchkomponente **DITA Element** konfigurieren und dann die Funktion über die Adobe Experience Manager Assets-Benutzeroberfläche verwenden. Weitere Details finden Sie im Abschnitt *Hinzufügen der DITA-Elementsuchkomponente in der Assets* unter Installieren und Konfigurieren von Adobe Experience Manager Guides as a Cloud Service.
+>Ihr Systemadministrator kann die Suchkomponente **DITA-Element** konfigurieren und dann die Funktion in der Adobe Experience Manager Assets-Benutzeroberfläche verwenden. Weitere Einzelheiten finden Sie im Abschnitt *DITA-Elementsuchkomponente in der Assets-Benutzeroberfläche hinzufügen* unter Installieren und Konfigurieren von Adobe Experience Manager Guides as a Cloud Service.
 
 Mit der Suchfunktion haben Sie folgende Möglichkeiten:
 
-- Suchen nach DITA-Inhalten basierend auf einem Elementwert, z. B. `author`= xml
-- Suchen nach DITA-Inhalten anhand eines Attributwerts, z. B. `@platform`= windows
-- Verwenden Sie eine Kombination aus DITA-Element und Attributwert, z. B. `author`= xml `AND` `@platform`= windows
+- Suche nach DITA-Inhalten basierend auf einem Elementwert, z. B. `author`= xml
+- Suchen nach DITA-Inhalten basierend auf einem Attributwert, z. B. `@platform`= Windows
+- Verwenden Sie eine Kombination aus DITA-Element und -Attributwert, z. B. `author`= xml `AND` `@platform`= windows
 
 Führen Sie die folgenden Schritte aus, um im Adobe Experience Manager-Repository nach DITA-Inhalten zu suchen:
 
 1. Öffnen Sie die Assets-Benutzeroberfläche.
 
-1. Wählen Sie in der linken Leiste die Option **Filter**.
+1. Wählen Sie in der linken Leiste **Filter** aus.
 
    ![](images/left-rail-filter.png){width="450" align="center"}
 
@@ -264,9 +263,9 @@ Führen Sie die folgenden Schritte aus, um im Adobe Experience Manager-Repositor
 
    ![](images/dita-element-search.png){width="450" align="center"}
 
-1. *\(Optional\)* Suchen Sie im Feld **Suchverzeichnis auswählen** nach dem Speicherort, in dem Sie suchen möchten.
+1. *\(Optional\)* Suchen Sie im Feld **Select-Suchordner** nach dem Speicherort, an dem Sie suchen möchten.
 
-1. Geben Sie im **DITA** ElementFilter den **Elementnamen**, **Attribut** und einen Wert an, nach dem Sie suchen möchten. Um beispielsweise nach Dokumenten zu suchen, die `author` Element enthalten, das `@type` Ersteller ist, müssen Sie die Informationen angeben, wie im folgenden Screenshot gezeigt:
+1. Geben Sie im Filter **DITA-Element** den **Elementnamen**, das **Attribut** und einen Wert an, nach dem Sie suchen möchten. Um beispielsweise nach Dokumenten zu suchen, die ein `author`-Element von `@type`-Ersteller enthalten, müssen Sie die Informationen angeben, wie im folgenden Screenshot gezeigt:
 
    ![](images/search-params.png){width="650" align="center"}
 
@@ -274,7 +273,7 @@ Führen Sie die folgenden Schritte aus, um im Adobe Experience Manager-Repositor
 
    Beachten Sie beim Festlegen der Suchkriterien die folgenden Punkte:
 
-   - Um nach einer exakten Phrase zu suchen, geben Sie die Phrase in Anführungszeichen (`"`) in das Feld Wert `"`.
+   - Um nach einer exakten Phrase zu suchen, geben Sie die Phrase in das Feld Wert innerhalb der Suche nach Anführungszeichen `"`Phrasen`"` ein.
    - Sie können bis zu 3 DITA-Element-Suchkriterien hinzufügen.
    - Wenn Sie mehrere Suchkriterien angeben, werden alle mit der Logik UND kombiniert.
    - Sie können in Ihren Suchkriterien kein Platzhalterzeichen verwenden. Um beispielsweise nach Plattform \(attribute\) mit dem Wert Windows zu suchen, können Sie weder **form noch Fenster angeben.
@@ -287,7 +286,7 @@ Führen Sie die folgenden Schritte aus, um nach Dateien auf der Grundlage ihres 
 
 1. Öffnen Sie die Assets-Benutzeroberfläche.
 
-1. Wählen **Filter** in der linken Leiste aus.
+1. Select **Filter** in der linken Leiste.
 1. Geben Sie Ihren Suchbegriff in die Suchleiste ein.
 1. Wenden Sie die erforderlichen Filter über die linke Leiste an.
 
@@ -307,7 +306,7 @@ Sie können Dateien auch nur löschen, wenn Sie zu einer bestimmten Benutzergrup
 
 >[!NOTE]
 >
-> Weitere Informationen zu den Konfigurationen für die Dateiverwaltung finden Sie in den Abschnitten *Verhindern des Löschens ausgecheckter Dateien* und *Verhindern des Löschens referenzierter Dateien* in Adobe Experience Manager Guides as a Cloud Service installieren und konfigurieren.
+> Weitere Informationen zu den Konfigurationsoptionen zur Dateiverwaltung finden Sie in den Abschnitten *Löschen von ausgecheckten Dateien verhindern* und *Löschen referenzierter Dateien verhindern* in der Adobe Experience Manager Guides as a Cloud Service installieren und konfigurieren.
 
 Wenn Ihr Administrator allen Benutzern die Berechtigung zum Löschen von Dateien erteilt hat, wird beim Löschen von Dateien mit Verweisen die folgende Meldung angezeigt:
 
@@ -340,7 +339,7 @@ Sie können Nicht-DITA-Dateien direkt im Editor öffnen, um eine Vorschau ihres 
 
 Führen Sie die folgenden Schritte aus, um den Versionsverlauf und die Kennzeichnungen einer Nicht-DITA-Datei anzuzeigen und zu verwalten:
 
-1. Öffnen Sie **Editor** und navigieren Sie im Explorer zur erforderlichen Nicht-DITA-Datei.
+1. Öffnen Sie den **Editor** und navigieren Sie im Explorer zur erforderlichen Nicht-DITA-Datei.
 2. Doppelklicken Sie auf die Datei, um sie im Editor zu öffnen.
 
    Die Datei wird in einer neuen Registerkarte geöffnet und zeigt die zugehörige Vorschau an.
@@ -353,13 +352,13 @@ Führen Sie die folgenden Schritte aus, um den Versionsverlauf und die Kennzeich
 
    ![](images/version-management-non-dita-files-editor.png){width="650" align="center"}
 
-3. Wählen Sie in **Symbolleiste** Dropdown-Menü „Menü“ aus und wählen Sie eine der folgenden Optionen:
+3. Wählen Sie in der Symbolleiste das Dropdown-Menü **Menü** aus und wählen Sie eine der folgenden Optionen aus:
 
-   - **Versionsverlauf**: Öffnet den Dialog Versionsverlauf, in dem Sie die verfügbaren Versionen der Datei zusammen mit den zugehörigen Beschriftungen und Kommentaren anzeigen können. Sie können Versionen vergleichen und zu einer früheren Version zurückkehren.
+   - **Versionsverlauf**: Öffnet das Dialogfeld Versionsverlauf, in dem Sie die verfügbaren Versionen der Datei zusammen mit den zugehörigen Beschriftungen und Kommentaren anzeigen können. Sie können Versionen vergleichen und zu einer früheren Version zurückkehren.
 
-   - **Versionsbezeichnung**: Öffnet das Dialogfeld Versionsbezeichnung , in dem Sie eine Version aus der Dropdown-Liste auswählen und die zugehörigen Beschriftungen anzeigen können. Sie können Versionsbezeichnungen mithilfe der verfügbaren Optionen hinzufügen oder aktualisieren. Das Dialogfeld zeigt auch eine Vorschau der ausgewählten Dateiversion an, sofern verfügbar.
+   - **Versionsbezeichnung**: Öffnet das Dialogfeld Versionsbezeichnung , in dem Sie eine Version aus der Dropdown-Liste auswählen und die zugehörigen Bezeichnungen anzeigen können. Sie können Versionsbezeichnungen mithilfe der verfügbaren Optionen hinzufügen oder aktualisieren. Das Dialogfeld zeigt auch eine Vorschau der ausgewählten Dateiversion an, sofern verfügbar.
 
-   Weitere Informationen finden Sie in den Abschnitten Versionsverlauf und Versionsbezeichnungen in [Symbolleiste im Editor](./web-editor-toolbar.md#menu-dropdown).
+   Weitere Informationen finden Sie in der [Symbolleiste im Editor](./web-editor-toolbar.md#menu-dropdown) in den Abschnitten Versionsverlauf und Versionsbezeichnungen.
 
 4. Nehmen Sie die erforderlichen Änderungen an den Versionskennzeichnungen vor oder überprüfen Sie die Versionsinformationen.
 
@@ -367,8 +366,8 @@ Führen Sie die folgenden Schritte aus, um den Versionsverlauf und die Kennzeich
 
 Führen Sie die folgenden Schritte aus, um den Versionsverlauf einer Nicht-DITA-Datei anzuzeigen:
 
-1. Greifen Sie in der **Assets-Benutzeroberfläche auf die Datei**.
-1. Wählen Sie die Datei aus, für die Sie den Versionsverlauf anzeigen möchten.
+1. Greifen Sie in der **Assets-Benutzeroberfläche** auf die Datei zu.
+1. Select : Die Datei, für die Sie den Versionsverlauf anzeigen möchten.
 1. Wählen Sie in der linken Leiste **Versionsverlauf** und wählen Sie eine Version aus.
 1. Sie können auch die Miniaturansichten der verschiedenen Versionen unter Versionsverlauf anzeigen.
 
@@ -390,4 +389,4 @@ Sie können die Versionsbeschriftungen der Datei auch über das Bedienfeld Versi
 
 
 
-**Übergeordnetes Thema:**&#x200B;[&#x200B; Inhalte verwalten](authoring.md)
+**Übergeordnetes Thema:**&#x200B;[&#x200B; Inhalt verwalten](authoring.md)
