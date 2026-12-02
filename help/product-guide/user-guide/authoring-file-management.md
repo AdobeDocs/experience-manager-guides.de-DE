@@ -389,4 +389,4 @@ Sie können die Versionsbeschriftungen der Datei auch über das Bedienfeld Versi
 
 
 
-**Übergeordnetes Thema:**[ Inhalt verwalten](authoring.md)
+**Übergeordnetes Thema:**&#x200B;[&#x200B; Inhalt verwalten](authoring.md)
