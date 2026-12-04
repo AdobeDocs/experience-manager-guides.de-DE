@@ -233,7 +233,7 @@ ht-degree: 11%
   - Einführung {#about-aemg}
     - [Über [!DNL Adobe Experience Manager Guides]](./user-guide/intro.md)
     - [!DNL AEM Guides] Arbeits- und Schlüsselfunktionen {#aemg-works-features}
-      - [Funktionsweise von  [!DNL AEM Guides] ](./user-guide/intro-how-dxml-works.md)
+      - [Funktionsweise von  [!DNL AEM Guides] &#x200B;](./user-guide/intro-how-dxml-works.md)
       - [Wichtige  [!DNL AEM Guides] Funktionen](./user-guide/intro-dxml-features.md)
   - Startseite {#home-page}
     - [[!DNL AEM Guides]-Startseiten-Erlebnis](./user-guide/intro-home-page.md)
@@ -488,7 +488,7 @@ ht-degree: 11%
     - Migrationsprozess für On-Premise {#migration-process-on-prem}
       - [Migration von Nicht-UUID zu UUID-Inhalt](./install-conf-guide/uuid-non-uuid.md)
       - [4.3.1 Migration von Nicht-UUID zu 4.3.2 UUID-Inhalten](./install-conf-guide/non-uuid-4-3.md)
-      - Migration von [4.6.0 non-UUID zu 4.6.1 UUID-Inhalten](./install-conf-guide/non-uuid-uuid-4-6.md)
+      - [Migration von 4.6.0 non-UUID zu 4.6.1 UUID-Inhalten](./install-conf-guide/non-uuid-uuid-4-6.md)
   - Benutzerdefiniertes DITA-OUT und Spezialisierung {#custom-dita-ot-cs}
     - [Verwenden benutzerdefinierter DITA-OT und DITA-Spezialisierung](./install-conf-guide/dita-ot-specialization.md)
   - Benutzergruppen und Sicherheit {#user-group-sec-cs}
