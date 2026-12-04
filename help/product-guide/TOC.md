@@ -2,9 +2,9 @@
 user-guide-title: Experience Manager Guides
 user-guide-description: Lesen Sie die Produktdokumentation zu Adobe Experience Manager Guides.
 breadcrumb-title: Dokumentation zu AEM Guides
-source-git-commit: f3225fd7090ddfdcba5ec80908d9e300520ae995
+source-git-commit: ab106760f98eb0bb6f7bbabd2bf18506ecbff0a5
 workflow-type: tm+mt
-source-wordcount: '2710'
+source-wordcount: '2716'
 ht-degree: 11%
 ---
 
@@ -53,7 +53,7 @@ ht-degree: 11%
         - Version 2026.03.0 {#2603-release}
           - {hide-from-toc}[Neuerungen](./release-info/whats-new-2026-03-0.md)
           - {hide-from-toc}[Behobene Probleme](./release-info/fixed-issues-2026-03-0.md)
-          - {hide-from-toc}[Upgrade-Anweisungen](./release-info/upgrade-instructions-2026-03-0.md)
+          - {hide-from-toc}[Aktualisierungsanweisungen](./release-info/upgrade-instructions-2026-03-0.md)
         - Version 2026.01.0 {#2601-release}
           - [Neue Funktionen](./release-info/whats-new-2026-01-0.md)
           - [Behobene Probleme](./release-info/fixed-issues-2026-01-0.md)
@@ -181,7 +181,7 @@ ht-degree: 11%
         - [Upgrade-Anweisungen](./release-info/upgrade-instructions-5-0-0-sp4.md)
       - Version 5.0.0 SP3 {#500-sp3-release}
         - [Behobene Probleme](./release-info/fixed-issues-5-0-0-sp3.md)
-        - [Upgrade-Anweisungen](./release-info/upgrade-instructions-5-0-0-sp3.md)
+        - [Aktualisierungsanweisungen](./release-info/upgrade-instructions-5-0-0-sp3.md)
       - Version 5.0.0 SP2 {#500-sp2-release}
         - [Behobene Probleme](./release-info/fixed-issues-5-0-0-sp2.md)
         - [Upgrade-Anweisungen](./release-info/upgrade-instructions-5-0-0-sp2.md)
@@ -200,7 +200,7 @@ ht-degree: 11%
         - [Upgrade-Anweisungen](./release-info/upgrade-instructions-4-6-0-sp2.md)
       - Version 4.6.0 SP1 {#460-sp1-release}
         - [Behobene Probleme](./release-info/fixed-issues-4-6-0-sp1.md)
-        - [Upgrade-Anweisungen](./release-info/upgrade-instructions-4-6-0-sp1.md)
+        - [Aktualisierungsanweisungen](./release-info/upgrade-instructions-4-6-0-sp1.md)
       - Version 4.6.0 {#460-release}
         - [Neue Funktionen](./release-info/whats-new-4-6.md)
         - [Behobene Probleme](./release-info/fixed-issues-4-6-0.md)
@@ -209,7 +209,7 @@ ht-degree: 11%
         - [Neue Funktionen](./release-info/whats-new-4-4.md)
         - [Behobene Probleme](./release-info/fixed-issues-4-4.md)
         - [Upgrade-Anweisungen](./release-info/upgrade-instructions-4-4.md)
-      - 4.3.1.5 {#4315-release}
+      - Version 4.3.1.5 {#4315-release}
         - [Behobene Probleme](./release-info/fixed-issues-4-3-1-5.md)
         - [Upgrade-Anweisungen](./release-info/upgrade-instructions-4-3-1-5.md)
       - Version 4.3.0 {#43-release}
@@ -231,10 +231,10 @@ ht-degree: 11%
       - [Versionshinweise zu 3.8.x](./release-info/release-notes-3-8.md)
 - Benutzerhandbuch (neue Benutzeroberfläche) {#user-guide}
   - Einführung {#about-aemg}
-    - [Info [!DNL Adobe Experience Manager Guides]](./user-guide/intro.md)
-    - [!DNL AEM Guides] Funktionen und Hauptfunktionen {#aemg-works-features}
-      - [Funktionsweise  [!DNL AEM Guides] &#x200B;](./user-guide/intro-how-dxml-works.md)
-      - [Wichtige  [!DNL AEM Guides] &#x200B;](./user-guide/intro-dxml-features.md)
+    - [Über [!DNL Adobe Experience Manager Guides]](./user-guide/intro.md)
+    - [!DNL AEM Guides] Arbeits- und Schlüsselfunktionen {#aemg-works-features}
+      - [Funktionsweise von  [!DNL AEM Guides] &#x200B;](./user-guide/intro-how-dxml-works.md)
+      - [Wichtige  [!DNL AEM Guides] Funktionen](./user-guide/intro-dxml-features.md)
   - Startseite {#home-page}
     - [[!DNL AEM Guides]-Startseiten-Erlebnis](./user-guide/intro-home-page.md)
     - [Repository-Schnittstelle](./user-guide/home-page-repository-view.md)
@@ -249,7 +249,7 @@ ht-degree: 11%
         - [Erstellen und Vorschau von Themen](./user-guide/create-preview-topics.md)
         - [Erstellen von Themen](./user-guide/web-editor-create-topics.md)
         - [Vorschau eines Themas](./user-guide/web-editor-preview-topics.md)
-      - {hide-from-toc}[Kennenlernen der Editor-Funktionen](./user-guide/web-editor-features.md)
+      - {hide-from-toc}[Funktionen des Editors kennen](./user-guide/web-editor-features.md)
       - Kennenlernen der Benutzeroberfläche und der Funktionen des Editors {#editor-interface-features}
         - [Überblick](./user-guide/intro-editor-interface.md)
         - [Kopfzeilenleiste](./user-guide/web-editor-header-bar.md)
@@ -265,7 +265,7 @@ ht-degree: 11%
       - [Unterstützung für Schematron-Dateien](./user-guide/support-schematron-file.md)
       - [Erstellen von Markdown-Dokumenten im Editor](./user-guide/web-editor-markdown-topic.md)
       - [Hinzufügen von Zitaten zu Inhalten](./user-guide/web-editor-apply-citations.md)
-      - [Verwenden von Daten aus Ihren Datenquellen](./user-guide/web-editor-content-snippet.md)
+      - [Daten aus Ihren Datenquellen verwenden](./user-guide/web-editor-content-snippet.md)
       - [Importieren von Inhalten mit dem Git-Connector](./user-guide/web-editor-git-connector.md)
       - [Dokumentstatus](./user-guide/web-editor-document-states.md)
       - [Kennzeichnungen verwenden](./user-guide/web-editor-use-label.md)
@@ -284,7 +284,7 @@ ht-degree: 11%
   - Inhalt überprüfen {#review}
     - [Einführung in die Überprüfung](./user-guide/review.md)
     - [Erstellen eines DITA-Projekts](./user-guide/authoring-create-dita-project.md)
-    - [Senden von Themen zur Überprüfung](./user-guide/review-send-topics-for-review.md)
+    - [Themen zur Überprüfung senden](./user-guide/review-send-topics-for-review.md)
     - [Themen überprüfen](./user-guide/review-topics.md)
     - [Prüfungsaufgabe mithilfe einer Benachrichtigung neu zuweisen](./user-guide/reassign-review-using-notification.md)
     - [Beenden der Prüfungsaufgabe als Prüferin bzw. Prüfer](./user-guide/review-complete-review-tasks.md)
@@ -313,7 +313,7 @@ ht-degree: 11%
       - [DITA-Map-Bericht über das Map-Dashboard](./user-guide/reports-ditamap.md)
       - [Bericht zur Wiederverwendung von Inhalt](./user-guide/reports-content-reuse.md)
       - [Bericht zum Konversionsstatus](./user-guide/reports-convertion-status.md)
-      - [Bericht zum Versionsverlauf für zurückgesetzte Dateien](./user-guide/reports-reverted-file-version-history.md)
+      - [Versionsverlaufsbericht für zurückgesetzte Dateien](./user-guide/reports-reverted-file-version-history.md)
     - Übersetzung von Inhalten {#translate-content}
       - [Übersicht über die Inhaltsübersetzung](./user-guide/translation.md)
       - [Best Practices für die Übersetzung von Inhalten](./user-guide/translation-first-time.md)
@@ -387,7 +387,7 @@ ht-degree: 11%
       - [Erstellen des ersten Entwurfs Ihres Inhalts](./user-guide/create-ai-assistant.md)
       - [Smart-Tagging mit dem KI-Assistenten](./user-guide/ai-assistant-agentic.md)
     - KI-Assistent im Standardmodus {#ai-assistant-standard}
-      - [KI-Assistent für das Authoring zur intelligenten Erstellung von Dokumenten](./user-guide/ai-assistant-right-panel.md)
+      - [KI-Authoring-Assistent, um Dokumente intelligent zu erstellen](./user-guide/ai-assistant-right-panel.md)
       - [KI-gestützte intelligente Vorschläge zum Erstellen von Inhalten](./user-guide/authoring-ai-based-smart-suggestions.md)
       - [Häufig gestellte Fragen](./user-guide/ai-assistant-faq.md)
   - Hilfeassistent in AEM Guides {#help-assistant-aem}
@@ -397,7 +397,7 @@ ht-degree: 11%
       - Einführung {#intro-lc}
         - {hide-from-toc}[Versionshinweise](./release-info-lt/release-notes-lt-2025-12-v2.md)
         - {hide-from-toc}[Versionshinweise](./release-info-lt/release-notes-lt-2026-02-v3.md)
-        - [Überblick über die Lern- und Schulungsinhalte](./learning-content/intro.md)
+        - [Übersicht über die Lern- und Schulungsinhalte](./learning-content/intro.md)
       - Einrichten des Kurses {#setup-course}
         - [Kursübersicht](./learning-content/course-overview.md)
         - [Erkunden der Benutzeroberfläche und Voraussetzungen](./learning-content/access-lc-interface-preq.md)
@@ -472,7 +472,7 @@ ht-degree: 11%
       - [Zusätzliche Konfiguration für das Upgrade von AEM Guides as a Cloud Service](./install-conf-guide/additional-config-for-upgrade.md)
       - [Konfigurationsüberschreibungen für Cloud Service](./install-conf-guide/download-install-config-override.md)
     - On-Premise {#on-prem}
-      - [Aktualisieren von AEM Guides On-Premise 4.6.0 und höher](./install-conf-guide/upgrade-aemg-latest-version.md)
+      - [Upgrade von AEM Guides On-Premise auf Version 4.6.0 und höher](./install-conf-guide/upgrade-aemg-latest-version.md)
       - [Aktualisieren früherer On-Premise-Versionen von AEM Guides](./install-conf-guide/upgrade-aemg-prev-versions.md)
       - [Konfigurationsaktualisierungen für Experience Manager Guides-Versionen](./install-conf-guide/configuration-on-prem.md)
   - Empfehlungen zur Leistungsoptimierung {#performance-optimization-aemg}
@@ -484,11 +484,11 @@ ht-degree: 11%
     - [Verwenden des curl-Befehls zum Hochladen von DITA-Inhalten](./install-conf-guide/use-curl-command.md)
     - [UUID-Dateimuster konfigurieren](./install-conf-guide/conf-uuid-filename-pattern.md)
     - [Migrieren von Nicht-DITA-Inhalten](./install-conf-guide/non-dita-content.md)
-    - [Migrieren von Inhalten von On-Premise zu Cloud Service](./install-conf-guide/migrate-on-premise-content-cloud.md)
+    - [Inhalte von On-Premise zu Cloud Service migrieren](./install-conf-guide/migrate-on-premise-content-cloud.md)
     - Migrationsprozess für On-Premise {#migration-process-on-prem}
       - [Migration von Nicht-UUID zu UUID-Inhalt](./install-conf-guide/uuid-non-uuid.md)
       - [4.3.1 Migration von Nicht-UUID zu 4.3.2 UUID-Inhalten](./install-conf-guide/non-uuid-4-3.md)
-      - [4.6.0 Nicht-UUID-zu-4.6.1-UUID-Inhaltsmigration](./install-conf-guide/non-uuid-uuid-4-6.md)
+      - [Migration von 4.6.0 non-UUID zu 4.6.1 UUID-Inhalten](./install-conf-guide/non-uuid-uuid-4-6.md)
   - Benutzerdefiniertes DITA-OUT und Spezialisierung {#custom-dita-ot-cs}
     - [Verwenden benutzerdefinierter DITA-OT und DITA-Spezialisierung](./install-conf-guide/dita-ot-specialization.md)
   - Benutzergruppen und Sicherheit {#user-group-sec-cs}
@@ -497,12 +497,12 @@ ht-degree: 11%
     - Konfigurieren von UUID- und nicht-UUID-basierten Dateinamen {#conf-filename}
       - [Dateinamen konfigurieren](./install-conf-guide/conf-file-names-overview.md)
       - [Konfigurieren automatischer Dateinamen basierend auf UUID](./install-conf-guide/auto-uuid-filenames.md)
-      - [Konfigurieren von RegX für gültige Dateinamenzeichen](./install-conf-guide/file-names-valid-regx.md)
+      - [RegX für gültige Dateinamenzeichen konfigurieren](./install-conf-guide/file-names-valid-regx.md)
     - Asset-Verarbeitung {#asset-processing}
       - [Asset-Verarbeitungsfunktion konfigurieren](./install-conf-guide/conf-asset-processing.md)
       - [Konfigurieren der Nachbearbeitung für einen Ordner](./install-conf-guide/conf-folder-post-processing.md)
     - [Versionsverwaltung](./install-conf-guide/version-management.md)
-    - [Konfigurieren der B-Baumbereinigung](./install-conf-guide/conf-btree-cleanup.md)
+    - [Bereinigung der B-Baumstruktur konfigurieren](./install-conf-guide/conf-btree-cleanup.md)
     - [Konfigurieren der DITA-Asset-Replikation](./install-conf-guide/conf-dita-asset-replication.md)
   - Editor-Konfigurationen {#editor-configs}
     - [Editor anpassen](./install-conf-guide/customize-overview.md)
@@ -513,14 +513,14 @@ ht-degree: 11%
     - [@navtitle standardmäßig einschließen](./install-conf-guide/auto-add-navtitle.md)
     - [Anzeige von UUID-basierten Links konfigurieren](./install-conf-guide/conf-uuid-based-links.md)
     - [Öffnen von DITA-Themen oder Zuordnungsdateien in derselben Registerkarte](./install-conf-guide/open-dita-files-same-tab.md)
-    - [Standard für den erweiterten Zuordnungs-Editor festlegen](./install-conf-guide/conf-default-map-editor.md)
+    - [Erweiterten Zuordnungs-Editor als Standard festlegen](./install-conf-guide/conf-default-map-editor.md)
     - [Konfigurieren der automatischen Speicherung von Dateien im Editor](./install-conf-guide/conf-auto-save-in-editor.md)
     - [Eingabeaufforderung zum Speichern als neue Version beim Schließen konfigurieren](./install-conf-guide/conf-save-as-new-version-close.md)
     - [Eingabeaufforderung zum Einchecken einer Datei beim Schließen konfigurieren](./install-conf-guide/conf-checkin-file-close.md)
     - [Konfigurieren zulässiger Sonderzeichen](./install-conf-guide/conf-special-chars.md)
     - [Anpassen des Standardwörterbuchs von AEM](./install-conf-guide/customize-aem-default-dictionary.md)
     - [Textfilter konfigurieren](./install-conf-guide/conf-text-filters.md)
-    - [Konfigurieren von Filtern für das Dialogfeld zum Durchsuchen von Dateien](./install-conf-guide/conf-custom-file-filters.md)
+    - [Filter für das Dialogfeld zum Durchsuchen von Dateien konfigurieren](./install-conf-guide/conf-custom-file-filters.md)
     - [Installieren von Paketen für die artikelbasierte Veröffentlichung](./install-conf-guide/conf-article-based-publishing.md)
     - [Konfigurieren der Ignorieren-Liste von Metadateneigenschaften](./install-conf-guide/conf-metadata-prop.md)
     - Editor-Einstellung für Cloud Service {#editor-cloud-settings}
@@ -528,10 +528,10 @@ ht-degree: 11%
       - [Konfigurieren der KI-gestützten intelligenten Vorschläge für das Authoring für Cloud Service](./install-conf-guide/conf-smart-suggestions.md)
       - [Konfigurieren der KI-gestützten Smart-Hilfe für die Suche nach Inhalten für Cloud Service](./install-conf-guide/conf-smart-help.md)
       - [Konfigurieren Sie die Option zum Bearbeiten in Oxygen für Cloud Service](./install-conf-guide/conf-edit-in-oxygen.md)
-      - [Konfigurieren der Anzeige eingefügter Tabellen für Cloud Service](./install-conf-guide/conf-pasted-tables.md)
+      - [Anzeige eingefügter Tabellen für Cloud Service konfigurieren](./install-conf-guide/conf-pasted-tables.md)
       - [Konfigurieren der PDF-Generierung für ein einzelnes Thema für Cloud Service](./install-conf-guide/conf-pdf-generation-dita-ot.md)
       - [Konfigurieren der Übersetzungsfunktion im Editor für Cloud Service](./install-conf-guide/conf-translation-editor.md)
-      - [Erstellen und Verwalten von Vorgaben für Konsistenzprüfungen](./install-conf-guide/conf-health-check-preset.md)
+      - [Voreinstellungen für Konsistenzprüfungen erstellen und verwalten](./install-conf-guide/conf-health-check-preset.md)
     - Editor-Einstellung für On-Premise {#editor-on-prem-settings}
       - [Neuen Editor konfigurieren](./install-conf-guide/conf-new-editor-on-prem.md)
       - [Konfigurieren zusätzlicher Sonderzeichen für On-Premise](/help/product-guide/web-editor/conf-additional-special-characters.md)
@@ -540,27 +540,27 @@ ht-degree: 11%
     - Datenquellen-Connector {#data-source}
       - [Konfigurieren eines Datenquellen-Connectors über die Benutzeroberfläche](./install-conf-guide/conf-data-source-connector-tools.md)
       - {hide-from-toc}[Konfigurieren eines Datenquellen-Connectors für Cloud Service](./install-conf-guide/conf-data-source-connector-cs.md)
-      - {hide-from-toc}[Erstellen und Konfigurieren des Git-Connectors über die Benutzeroberfläche](./install-conf-guide/conf-git-connector.md)
+      - {hide-from-toc}[Git-Connector über die Benutzeroberfläche erstellen und konfigurieren](./install-conf-guide/conf-git-connector.md)
   - Globale Profile und Profile auf Ordnerebene {#global-folder-profiles}
-    - [Konfigurieren von globalen Profilen oder Profilen auf Ordnerebene](./install-conf-guide/conf-profiles.md)
+    - [Globale Profile oder Profile auf Ordnerebene konfigurieren](./install-conf-guide/conf-profiles.md)
   - Topic- und Zuordnungsvorlagen {#topic-map-template}
     - [Konfigurieren von Themen- und Zuordnungsvorlagen](./install-conf-guide/conf-template-tags.md)
     - [Konfigurieren einer benutzerdefinierten DITA-Themenvorlage](./install-conf-guide/conf-template-tags-custom-dita-topic-template.md)
     - [Konfigurieren einer benutzerdefinierten DITA-Zuordnungsvorlage](./install-conf-guide/conf-template-tags-custom-dita-map-templates.md)
   - Dokumentstatus {#doc-state}
     - [Dokumentstatus konfigurieren](./install-conf-guide/customize-doc-state.md)
-    - [Konfigurieren von Dokumentenstatusfiltern für Cloud Service](./install-conf-guide/conf-doc-state-filters.md)
+    - [Dokumentstatusfilter für Cloud Service konfigurieren](./install-conf-guide/conf-doc-state-filters.md)
   - Konfigurieren von Workspace-Einstellungen {#workspace-configs}
     - [Workspace-Einstellungen](./install-conf-guide/workspace-settings.md)
   - AEM Assets-Suche {#aem-asset-search}
-    - [Konfigurieren der Suche für die AEM Assets-Benutzeroberfläche](./install-conf-guide/conf-dita-search.md)
+    - [Suche für die AEM Assets-Benutzeroberfläche konfigurieren](./install-conf-guide/conf-dita-search.md)
   - Einstellungen zur Ausgabegenerierung {#output-gen-config}
     - [Einstellungen für die Ausgabegenerierung konfigurieren](./install-conf-guide/conf-output-generation.md)
     - Konfigurieren der Ausgabeeinstellungen der AEM-Site {#conf-aem-sites-output}
       - [Herunterladen und Installieren von AEM Sites-Vorlagen](./install-conf-guide/download-install-aem-sites-templates.md)
       - [Allgemeine Anweisungen zum Anpassen neuer AEM-Site-Vorlagen](./install-conf-guide/customize-existing-site-template.md)
       - [Anpassen der vorhandenen AEM-Site-Ausgabe](./install-conf-guide/customize-aem-site-output.md)
-      - [Passen Sie die DITA-Elementzuordnung mit AEM-Komponenten für die veraltete Ausgabe der AEM-Site an](./install-conf-guide/customize-dita-element-mapping-aem-components.md)
+      - [DITA-Elementzuordnung mit AEM-Komponenten für veraltete AEM-Site-Ausgaben anpassen](./install-conf-guide/customize-dita-element-mapping-aem-components.md)
       - [Überlagern von HTML-Tags in der AEM Sites-Ausgabe für On-Premise](./install-conf-guide/overlay-html-tags-aem-sites-on-prem.md)
       - [Konfigurieren gültiger Dateinamen für die AEM Site-Ausgabe](./install-conf-guide/conf-file-names-valid-regx-aem-site-output.md)
     - Native PDF-Veröffentlichung {#config-native-pdf-publish}
@@ -578,17 +578,17 @@ ht-degree: 11%
         - [Hinzufügen eines benutzerdefinierten Lesezeichens in der PDF-Ausgabe](./native-pdf/add-custom-bookmark.md)
         - [Verwenden von JavaScript zum Arbeiten mit Inhalten oder Stilen](./native-pdf/use-javascript-content-style.md)
         - [Anwenden von Stilen auf Fußnoten](./native-pdf/footnote-number-style.md)
-        - [Konfigurieren der neuen Veröffentlichungs-Engine für Native PDF](./native-pdf/conf-new-pdf-engine.md)
+        - [Neue Veröffentlichungs-Engine für native PDF konfigurieren](./native-pdf/conf-new-pdf-engine.md)
       - [Arbeiten mit der nativen PDF-Engine v2](./native-pdf/new-pdf-engine.md)
       - [Konfigurieren des Renderings von Anhängen für das Map-Rendering für native PDF](./install-conf-guide/conf-appendix-map-ref-native-pdf.md)
-      - [Konfigurieren des Knotenprozesses für die native PDF-Veröffentlichung für Cloud Service](./native-pdf/conf-node-options-cs.md)
-      - [Konfigurieren von JVM-Flags für native PDF-Veröffentlichung für On-Premise](./native-pdf/conf-jvm-flags-on-prem.md)
+      - [Knotenprozess für native PDF-Veröffentlichung für Cloud Service konfigurieren](./native-pdf/conf-node-options-cs.md)
+      - [JVM-Flags für native PDF-Veröffentlichung für On-Premise konfigurieren](./native-pdf/conf-jvm-flags-on-prem.md)
     - Konfigurieren von Inhalten und Experience Fragments für Cloud Service {#conf-content-exp-fragment}
       - [Erstellen einer Zuordnung zwischen einem Thema und einem Inhaltsfragment](./install-conf-guide/conf-mapping-topic-content-fragment-cs.md)
       - [Erstellen einer Zuordnung zwischen einem Thema und einem Experience Fragment](./install-conf-guide/conf-mapping-topic-content-exp-cs.md)
-    - [Größenbeschränkung für XML-Parser-Entitäten konfigurieren](./install-conf-guide/conf-xml-parsing.md)
+    - [Größenbeschränkung der XML-Parser-Entität konfigurieren](./install-conf-guide/conf-xml-parsing.md)
   - Anpassung des Workflows {#workflow}
-    - [Konfigurieren und Anpassen von Workflows](./install-conf-guide/conf-customize-workflows.md)
+    - [Workflows konfigurieren und anpassen](./install-conf-guide/conf-customize-workflows.md)
   - Integrationen {#aemg-integrations}
     - [Integrieren von Desktop-basierten XML-Editoren](./install-conf-guide/integrate-desktop-editors.md)
     - [Konfigurieren von Workfront für Cloud Service](./install-conf-guide/conf-workfront.md)
@@ -596,18 +596,18 @@ ht-degree: 11%
     - [Konfigurieren der Initialisierung der Zielkopie für On-Premise](./install-conf-guide/conf-translation-copies-on-prem.md)
     - [Konfigurieren einer neuen Baseline für On-Premise](./install-conf-guide/conf-new-baseline-on-prem.md)
     - [Konfigurieren des Überspringens von Peer-Links für On-Premise](./install-conf-guide/conf-skip-peer-links-on-prem.md)
-    - {hide-from-toc}[Konfigurieren neuer Zuordnungssammlungen für die Ausgabegenerierung](./install-conf-guide/conf-new-map-collection-on-prem.md)
+    - {hide-from-toc}[Neue Zuordnungssammlungen für die Ausgabegenerierung konfigurieren](./install-conf-guide/conf-new-map-collection-on-prem.md)
     - AEM Guides MCP-Integration {#mcp}
       - [Verwenden des AEM Guides MCP-Servers](./install-conf-guide/conf-aem-guides-mcp.md)
       - [Einrichten des AEM Guides MCP-Servers](./install-conf-guide/configure-aem-guides-mcp.md)
       - [Konfigurieren der MCP-Verbindungseinstellungen für AEM Guides On-Premise](./install-conf-guide/configure-aem-guides-mcp-on-prem.md)
   - Erweitern der Funktionen {#aemg-customization}
     - [Bereitstellen eines benutzerdefinierten Index für die Funktion zum Suchen und Ersetzen für Cloud Service](./install-conf-guide/custom-indexing-cs.md)
-    - [Neuindizieren für die Funktion „Suchen und Ersetzen“ für On-Premise](./install-conf-guide/custom-indexing-on-prem.md)
+    - [Neuindizieren für Funktion zum Suchen und Ersetzen für On-Premise](./install-conf-guide/custom-indexing-on-prem.md)
     - [Konfigurieren der Funktion zum Suchen und Ersetzen für On-Premise](./install-conf-guide/conf-find-replace-on-prem.md)
     - [Indizieren von Themen in einer Prüfungsaufgabe](./install-conf-guide/index-review-tasks.md)
     - [Komponentenzuordnung für AEM Sites](./install-conf-guide/component-mapping.md)
-    - [Konfigurieren von Vorlagenvoreinstellungen für die Ausgabegenerierung](./install-conf-guide/template-presets-output-generation.md)
+    - [Vorlagenvorgaben für die Ausgabegenerierung konfigurieren](./install-conf-guide/template-presets-output-generation.md)
   - Anhang {#appendix}
     - [Anhang](./install-conf-guide/aemg-appendix.md)
 
@@ -650,6 +650,7 @@ ht-degree: 11%
     - [Veröffentlichen in AEM Guides](./knowledge-base/expert-sessions/publishing-in-aem-guides-aug25.md)
     - [Inhaltsüberprüfung in AEM Guides](./knowledge-base/expert-sessions/review-in-aem-guides-jan2026.md)
     - [AEM GUIDES - MCP](./knowledge-base/expert-sessions/guides-mcp-oct2026.md)
+    - [AEM Guides - Rest- und Java-API](./knowledge-base/expert-sessions/guides-apis-nov2026.md)
   - Artikel {#kb-articles}
     - [Überblick](./knowledge-base/kb-articles/introduction.md)
     - Authoring {#authoring}
@@ -680,7 +681,7 @@ ht-degree: 11%
           - [Rendering-Widgets](./guides-ui-extensions/aem_guides_framework/Widgets/rendering-widget.md)
           - [Grundlegende Widgets](./guides-ui-extensions/aem_guides_framework/Widgets/basic-widget.md)
         - [Änderungen am Erweiterungs-Framework für Editor 2.0](./guides-ui-extensions/getting-started/editor-extension-guide.md)
-        - [Migrieren des Erweiterungs-Frameworks zum Editor 2.0](./guides-ui-extensions/getting-started/migrating-extensions-new-editor.md)
+        - [Erweiterungs-Framework nach Editor 2.0 migrieren](./guides-ui-extensions/getting-started/migrating-extensions-new-editor.md)
       - Erste Schritte {#getting-started}
         - [Einführung](./guides-ui-extensions/getting-started/introduction.md)
         - [Installationshandbuch](./guides-ui-extensions/getting-started/integrating-customisations.md)
@@ -717,7 +718,7 @@ ht-degree: 11%
       - [Konfigurieren von auf Microservices basierender Veröffentlichung mit OAuth-Authentifizierung](./knowledge-base/publishing/configure-microservices-imt-config.md)
       - [Konfigurieren von Edge Delivery Services](./knowledge-base/publishing/configure-eds.md)
       - [Konfigurieren von GitLab für Edge Delivery Services](./knowledge-base/publishing/configure-eds-gitlab.md)
-      - [Veröffentlichen von Benchmarks in der AEM Cloud](./knowledge-base/publishing/publishing-benchmarks-on-aem-cloud.md)
+      - [Veröffentlichen von Benchmarks in AEM Cloud](./knowledge-base/publishing/publishing-benchmarks-on-aem-cloud.md)
     - Workflows {#workflows}
       - [Nachgenerierungs-Workflow](./knowledge-base/kb-articles/workflows/using-post-generation-workflow.md)
     - Übersetzung {#translation}
@@ -727,4 +728,4 @@ ht-degree: 11%
       - [Arbeiten mit bedingten Inhalten](./knowledge-base/kb-articles/content-architecture/working-with-conditional-content.md)
       - [Arbeiten mit Schlüsseln](./knowledge-base/kb-articles/content-architecture/working-with-keys.md)
       - [Aktivieren von kontextuellen Inhaltsvariablen (CCVAR) in von AEM Guides generierten AEM Sites-Seiten](./knowledge-base/kb-articles/publishing/enabling-contextual-content-variables-in-aem-sites-via-aemguides.md)
-  - {hide-from-toc}[Verwenden Sie den Sauerstoffanschluss](./oxygen-connector/use-aem-connector.md)
+  - {hide-from-toc}[Sauerstoffanschluss verwenden](./oxygen-connector/use-aem-connector.md)
