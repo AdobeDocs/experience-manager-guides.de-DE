@@ -2,7 +2,7 @@
 user-guide-title: Experience Manager Guides
 user-guide-description: Lesen Sie die Produktdokumentation zu Adobe Experience Manager Guides.
 breadcrumb-title: Dokumentation zu AEM Guides
-source-git-commit: ab106760f98eb0bb6f7bbabd2bf18506ecbff0a5
+source-git-commit: 083e48222bff829960500765eb5a9cd6dfdd1bda
 workflow-type: tm+mt
 source-wordcount: '2716'
 ht-degree: 11%
@@ -233,7 +233,7 @@ ht-degree: 11%
   - Einführung {#about-aemg}
     - [Über [!DNL Adobe Experience Manager Guides]](./user-guide/intro.md)
     - [!DNL AEM Guides] Arbeits- und Schlüsselfunktionen {#aemg-works-features}
-      - [Funktionsweise von  [!DNL AEM Guides] &#x200B;](./user-guide/intro-how-dxml-works.md)
+      - [Funktionsweise von  [!DNL AEM Guides] ](./user-guide/intro-how-dxml-works.md)
       - [Wichtige  [!DNL AEM Guides] Funktionen](./user-guide/intro-dxml-features.md)
   - Startseite {#home-page}
     - [[!DNL AEM Guides]-Startseiten-Erlebnis](./user-guide/intro-home-page.md)
@@ -454,7 +454,7 @@ ht-degree: 11%
     - Leistungsmanagement {#performance-management}
       - [Paginiertes Laden von Dateien und Ordnern](./user-guide/paginated-loading-assets.md)
 - Benutzerhandbuch (alte Benutzeroberfläche) {#user-guide-old-ui}
-  - [Übersicht über AEM Guides](https://experienceleague.adobe.com/de/docs/experience-manager-guides/using-old-ui/overview){target="_blank"}
+  - [Übersicht über AEM Guides](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using-old-ui/overview){target="_blank"}
 - Installation und Konfiguration {#install-conf-guide}
   - [Herunterladen, Installieren und Aktualisieren](./install-conf-guide/introduction.md)
   - Installationsprozess für Cloud Service {#deploy-conf-aemg-cs}
@@ -488,7 +488,7 @@ ht-degree: 11%
     - Migrationsprozess für On-Premise {#migration-process-on-prem}
       - [Migration von Nicht-UUID zu UUID-Inhalt](./install-conf-guide/uuid-non-uuid.md)
       - [4.3.1 Migration von Nicht-UUID zu 4.3.2 UUID-Inhalten](./install-conf-guide/non-uuid-4-3.md)
-      - [Migration von 4.6.0 non-UUID zu 4.6.1 UUID-Inhalten](./install-conf-guide/non-uuid-uuid-4-6.md)
+      - Migration von [4.6.0 non-UUID zu 4.6.1 UUID-Inhalten](./install-conf-guide/non-uuid-uuid-4-6.md)
   - Benutzerdefiniertes DITA-OUT und Spezialisierung {#custom-dita-ot-cs}
     - [Verwenden benutzerdefinierter DITA-OT und DITA-Spezialisierung](./install-conf-guide/dita-ot-specialization.md)
   - Benutzergruppen und Sicherheit {#user-group-sec-cs}
@@ -729,3 +729,4 @@ ht-degree: 11%
       - [Arbeiten mit Schlüsseln](./knowledge-base/kb-articles/content-architecture/working-with-keys.md)
       - [Aktivieren von kontextuellen Inhaltsvariablen (CCVAR) in von AEM Guides generierten AEM Sites-Seiten](./knowledge-base/kb-articles/publishing/enabling-contextual-content-variables-in-aem-sites-via-aemguides.md)
   - {hide-from-toc}[Sauerstoffanschluss verwenden](./oxygen-connector/use-aem-connector.md)
+
