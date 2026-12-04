@@ -3,11 +3,10 @@ title: AEM Guides - APIs
 description: Erfahren Sie, wie Sie den Content supply chain mit AEM Guides-REST-APIs und der Java-SDK verbinden, um die Erfassung, Übersetzung, Veröffentlichung und Nachbearbeitung von Inhalten zu automatisieren
 feature: Developer Tools, APIs
 role: Developer, Admin, Leader
-source-git-commit: 8c50bc1d9bac7fa3ce07a3313458110fb5330727
+source-git-commit: 083e48222bff829960500765eb5a9cd6dfdd1bda
 workflow-type: tm+mt
 source-wordcount: '411'
 ht-degree: 1%
-
 ---
 
 # Verbinden des supply chain-Inhalts mit AEM Guides-APIs
