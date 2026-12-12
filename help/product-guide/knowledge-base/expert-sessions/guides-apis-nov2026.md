@@ -19,7 +19,7 @@ In dieser Sitzung erfahren Sie, wie Sie mit AEM Guides-APIs die Erfassung, Über
 
 ## Sitzungsaufzeichnung
 
->[!VIDEO](https://video.tv.adobe.com/v/3509172/java-api-guides-api-rest-api)
+>[!VIDEO](https://video.tv.adobe.com/v/3509179?captions=ger)
 
 ## Lichter
 
