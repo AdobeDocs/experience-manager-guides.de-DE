@@ -9,10 +9,10 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 7b1cfa6d7136e6a0802eaaab243218ff25b43fdc
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '927'
-ht-degree: 3%
+source-wordcount: '940'
+ht-degree: 4%
 ---
 # Aktualisierungsanweisungen für die Version 5.2.0 Service Pack 1 (September 2026)
 
@@ -42,7 +42,7 @@ Verwenden Sie die folgenden Ressourcen, wenn Sie benutzerdefinierte Java-Plug-in
 |---|---|---|----|
 | 5.2.0 Service Pack 1 (UUID) | 5.2.2 | [AEM Guides SDK-API 5.2.2](https://central.sonatype.com/artifact/com.adobe.aem/aem-guides-sdk-api/5.2.2/) | [Javadoc 5.2.2](https://javadoc.io/doc/com.adobe.aem/aem-guides-sdk-api/latest/index.html) |
 
-Weitere Informationen finden Sie unter [Konfigurieren und Verwenden der API-JAR-Datei aus dem Maven Central Repository](https://experienceleague.adobe.com/de/docs/experience-manager-guides/using/api-reference/introduction).
+Weitere Informationen finden Sie unter [Konfigurieren und Verwenden der API-JAR aus dem Maven Central Repository](https://experienceleague.adobe.com/en/docs/experience-manager-guides/using/api-reference/introduction).
 
 
 ### FrameMaker und FrameMaker Publishing Server
@@ -55,6 +55,7 @@ Weitere Informationen finden Sie unter [Konfigurieren und Verwenden der API-JAR-
 
 | Freigabe | Fenster des Sauerstoffanschlusses | Oxygen Connector Mac | In Oxygen Windows bearbeiten | In Oxygen Mac bearbeiten |
 | --- | --- | --- |--- |--- |
+| 5.2.0 Service Pack 1 (UUID) | 3.9-uuid.2 | 3.9-uuid.2 | 2,3 | 2,3 |
 | 5.2.0 Service Pack 1 (UUID) | 3.8-uuid.1 | 3.8-uuid.1 | 2,3 | 2,3 |
 
 ### Version der Wissensdatenbankvorlage
@@ -77,7 +78,7 @@ Stellen Sie vor dem Start des Upgrades auf Experience Manager Guides 5.2.0 Servi
 
 1. Aktualisierung auf Experience Manager Guides Version 5.2.0.
 1. (Optional) Alle Übersetzungsaufgaben wurden geschlossen.
-1. Protokollebene für `com.adobe.fmdita.translationservices.TranslationMapUpgradeScript` Klasse in &quot;**&quot;** und diese Protokolle in einer neuen Protokolldatei anhängen, z. B. `logs/translation_upgrade.log`.
+1. Protokollebene für Klasse `com.adobe.fmdita.translationservices.TranslationMapUpgradeScript` in **INFO** geändert und diese Protokolle in einer neuen Protokolldatei angehängt, z. B. `logs/translation_upgrade.log`.
 
 ## Aktualisierungspfad für Experience Manager Guides 5.2.0 Service Pack 1
 
@@ -87,7 +88,7 @@ Sie können Ihre aktuelle Version von Experience Manager Guides einfach auf Vers
 >
 > - **Für AEM 6.5 LTS**: Experience Manager Guides 5.2.0 Service Pack 1 wird nur mit AEM 6.5 LTS Service Pack 2 unterstützt.
 > - **Für AEM 6.5**: Experience Manager Guides 5.2.0 Service Pack 1 wird nur mit AEM 6.5 Service Pack 24, 23 und 22 unterstützt.
-> - Wenn Sie derzeit AEM 6.5 verwenden und planen, auf AEM 6.5 LTS zu wechseln, stellen Sie sicher, dass Sie zuerst das AEM-Upgrade abschließen, bevor Sie mit dem Experience Manager Guides 5.2.0-Upgrade fortfahren. Weitere Informationen finden Sie unter [Upgrade auf Adobe Experience Manager (AEM) 6.5 LTS](https://experienceleague.adobe.com/de/docs/experience-manager-65-lts/content/implementing/deploying/upgrading/upgrade).
+> - Wenn Sie derzeit AEM 6.5 verwenden und planen, auf AEM 6.5 LTS zu wechseln, stellen Sie sicher, dass Sie zuerst das AEM-Upgrade abschließen, bevor Sie mit dem Experience Manager Guides 5.2.0-Upgrade fortfahren. Weitere Informationen finden Sie unter [Aktualisieren auf Adobe Experience Manager (AEM) 6.5 LTS](https://experienceleague.adobe.com/en/docs/experience-manager-65-lts/content/implementing/deploying/upgrading/upgrade).
 > - Wenn Sie derzeit AEM 6.5 verwenden und planen, auf AEM 6.5 Service Pack 24 oder höher zu wechseln, stellen Sie sicher, dass Sie zuerst das AEM-Upgrade abschließen. Installieren Sie anschließend Experience Manager Guides 5.2.0 neu. Vor der Installation von Experience Manager Guides 5.2.1.
 
 Bevor Sie mit dem Upgrade auf Version 5.2.0 Service Pack 1 von Experience Manager Guides fortfahren, müssen Sie die folgenden Punkte berücksichtigen:
@@ -96,10 +97,10 @@ Bevor Sie mit dem Upgrade auf Version 5.2.0 Service Pack 1 von Experience Manage
 - Wenn Sie Version 5.0.0, 5.0.3, 5.1.0, 5.1.3 oder 5.1.4 verwenden, können Sie direkt auf Version 5.2.0 aktualisieren.
 - Wenn Sie Version 4.6.3, 4.6.4, 5.0.x verwenden, können Sie direkt auf Version 5.1.0 aktualisieren.
 - Wenn Sie Version 4.6.0, 4.6.1 verwenden, müssen Sie auf Version 4.6.3 oder 4.6.4 oder 5.0.0 aktualisieren, bevor Sie auf Version 5.1.0 aktualisieren.
-- Wenn Sie Version 4.3.x, 4.2, 4.2.1 (Hotfix 4.2.1.3), 4.1 oder 4.1.x verwenden, müssen Sie vor dem Upgrade auf Version 5.1.0 ein Upgrade auf Version 4.4 durchführen.
+- Wenn Sie Version 4.3.x, 4.2, 4.2.1 (Hotfix 4.2.1.3), 4.1 oder 4.1.x verwenden, müssen Sie auf Version 4.4 aktualisieren, bevor Sie auf Version 5.1.0 aktualisieren.
 - Wenn Sie Version 4.0 verwenden, müssen Sie auf Version 4.2 aktualisieren, bevor Sie auf Version 4.3.x aktualisieren.
 - Wenn Sie Version 3.8.5 verwenden, müssen Sie auf Version 4.0 aktualisieren, bevor Sie auf Version 4.2 aktualisieren.
-- Wenn Sie eine Version vor 3.8.5 verwenden, lesen Sie den Abschnitt zum Upgrade von Experience Manager Guides im produktspezifischen Installationshandbuch, das auf der [Adobe Experience Manager Guides-Hilfe für PDF Archive](https://helpx.adobe.com/xml-documentation-for-experience-manager/archive.html) verfügbar ist.
+- Wenn Sie eine Version vor 3.8.5 verwenden, lesen Sie den Abschnitt zum Upgrade von Experience Manager Guides im produktspezifischen Installationshandbuch, das auf der [Adobe Experience Manager Guides-Hilfe für das PDF-Archiv](https://helpx.adobe.com/xml-documentation-for-experience-manager/archive.html) verfügbar ist.
 
 ## Upgrade-Prozess für Experience Manager Guides 5.2.0 Service Pack 1
 
@@ -109,9 +110,9 @@ Bevor Sie mit dem Upgrade auf Version 5.2.0 Service Pack 1 von Experience Manage
 
 1. Laden Sie das Versionspaket 5.2.0 Service Pack 1 vom [Adobe Software Distribution-Portal](https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html) herunter.
 1. Installieren Sie das Versionspaket, auf dem Sie das Upgrade durchführen möchten, und warten Sie, bis das Paket installiert ist.
-1. *(Optional)* Upgrade des Oxygen Connector-Plug-ins, das mit der Version veröffentlicht wurde, auf die Sie ein Upgrade durchführen.
+1. *(Optional)* Upgrade des Oxygen-Connector-Plug-ins, das mit der Version veröffentlicht wurde, auf die Sie ein Upgrade durchführen.
 1. Löschen Sie den Browser-Cache nach der Installation des Pakets.
-1. Wenn Sie die Einstellung `Enable markup find and replace` für den Zugriff auf die Funktion zum Suchen und Ersetzen in der Quellansicht für zuvor erfasste Inhalte aktiviert haben, müssen Sie den `guidesAssetLucene` neu indizieren. Weitere Informationen finden Sie unter [Neuindizierung für Suchen und Ersetzen](../install-conf-guide/custom-indexing-on-prem.md).
+1. Wenn Sie die Einstellung `Enable markup find and replace` für den Zugriff auf die Funktion zum Suchen und Ersetzen in der Quellansicht für zuvor erfasste Inhalte aktiviert haben, müssen Sie den `guidesAssetLucene`-Index neu indizieren. Weitere Informationen finden Sie unter [Neuindizierung für Suchen und Ersetzen](../install-conf-guide/custom-indexing-on-prem.md).
 
 
 
