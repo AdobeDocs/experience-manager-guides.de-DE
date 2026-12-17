@@ -14,20 +14,20 @@ feature_v2:
 role_v2:
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
     internal-label: Leader
-source-git-commit: a3144f0078b2073289043befacc5e2358b9c0e02
+source-git-commit: 01a88b2120f156893f2346b5ee1a668b54936fb1
 workflow-type: tm+mt
-source-wordcount: '816'
+source-wordcount: '892'
 ht-degree: 1%
 ---
 # Es wurden Probleme in Version 5.2.0 Service Pack 3 (November 2026) behoben
 
 Dieser Artikel behandelt die in verschiedenen Bereichen von Version 5.2.0 Service Pack 3 von Adobe Experience Manager Guides behobenen Fehler.
 
-Erfahren Sie mehr [Upgrade-Anweisungen für Version 5.2.0 Service Pack 3](upgrade-instructions-5-2-0-sp3.md).
+Erfahren Sie mehr über [Aktualisierungsanweisungen für die Version 5.2.0 Service Pack 3](upgrade-instructions-5-2-0-sp3.md).
 
 ## Editor 2.0
 
-- Wenn Sie eine Tabelle aus dem Autorenmodus kopieren und in den Autorenmodus einfügen, werden Attribute wie `colwidth` und alle anderen in `colspec` definierten Attribute entfernt, wodurch die Spaltenbreiteneinstellungen verloren gehen. (GUIDES-52916)
+- Durch Kopieren einer Tabelle aus dem Autorenmodus und Einfügen in den Autorenmodus werden Attribute wie `colwidth` und alle anderen in `colspec` definierten Attribute entfernt, wodurch die Spaltenbreiteneinstellungen verloren gehen. (GUIDES-52916)
 - Wenn eine Tabelle aus Microsoft Word eingefügt wird, werden die Kopfzeilenzellen erstellt, ihr Inhalt geht jedoch verloren. (GUIDES-49847)
 - Wenn Code mithilfe von Strg+V aus Microsoft Word oder ähnlichen Texteditoren in ein `codeblock`-Element eingefügt wird, gehen Zeilenumbrüche und führende Leerzeichen verloren und der Code wird in eine einzelne Zeile reduziert. (GUIDES-33247)
 
@@ -37,22 +37,22 @@ Erfahren Sie mehr [Upgrade-Anweisungen für Version 5.2.0 Service Pack 3](upgrad
 
 ## Publishing
 
-- Beim Veröffentlichen einer DITA-Zuordnung mit `processing-role=resource-only` in AEM Sites (mit Zuordnung veralteter Komponenten) werden für diese Elemente in zusätzlichen Szenarien, wie z. B. `topicgroup` und bestimmten Inhaltskonfigurationen, verwaiste Sites-Seiten generiert. (GUIDES-37650)
-- Die Verzweigungsfilterung erzeugt zusätzliche Seiten für unerwünschte Themen, die als `keydef` verwendet werden (die durch DITA-OT `resource-only ="true"` sind). (GUIDES-19701)
+- Beim Veröffentlichen einer DITA-Zuordnung mit `processing-role=resource-only` Elementen in AEM Sites (mit veralteter Komponentenzuordnung) werden in zusätzlichen Szenarien wie `topicgroup` Elementen und bestimmten Inhaltskonfigurationen für diese Elemente verwaiste Website-Seiten generiert. (GUIDES-37650)
+- Die Verzweigungsfilterung erzeugt zusätzliche Seiten für unerwünschte Themen, die als `keydef` verwendet werden (und die durch DITA-OT als `resource-only ="true"` gekennzeichnet sind). (GUIDES-19701)
 - Wenn Sie im Zuordnungs-Dashboard eine andere Voreinstellung auswählen, wird ein Aufruf zum Abrufen von Peer-Links ausgeführt, was zu einer zusätzlichen Verarbeitung führt. (GUIDES-53703)
-- In der nativen PDF-Ausgabe sind Themenverweise, die mit `toc="no"` Attribut gekennzeichnet sind, weiterhin im Inhaltsverzeichnis enthalten, was zu einem langen und überladenen Inhaltsverzeichnis führt. (GUIDES-20156)
+- In der nativen PDF-Ausgabe sind Themenverweise, die mit dem Attribut `toc="no"` gekennzeichnet sind, weiterhin im Inhaltsverzeichnis enthalten, was zu einem langen und überladenen Inhaltsverzeichnis führt. (GUIDES-20156)
 - In einigen Fällen, in denen eine vollständige DITA-Zuordnung mithilfe einer dynamischen Basislinie generiert und in AEM Sites veröffentlicht wird, werden bestimmte Themen mit früheren oder nicht genehmigten Versionen anstelle der aktuellen genehmigten Versionen veröffentlicht. (GUIDES-55646)
-- Bei der Verarbeitung einer großen Anzahl von Assets tritt `PurgePresetExecutionDataJob` manchmal auf ein nicht verarbeitetes `RuntimeNodeTraversalException`, wodurch der Auftrag in einer Endlosschleife stecken bleibt und übermäßige Protokolle generiert. (GUIDES-53897)
+- Bei der Verarbeitung einer großen Anzahl von Assets tritt bei `PurgePresetExecutionDataJob` manchmal ein unbehandeltes `RuntimeNodeTraversalException` auf, wodurch der Auftrag in einer Endlosschleife stecken bleibt und übermäßige Protokolle generiert werden. (GUIDES-53897)
 - In der nativen PDF-Ausgabe wird das für ein `topichead`- oder `topicgroup`-Element festgelegte `outputclass`-Attribut nicht auf den resultierenden PDF-Abschnitt angewendet oder übertragen. (GUIDES-22950)
-- In einigen Fällen ist bei der Veröffentlichung mit der nativen PDF-Engine v1 die Leserichtung von Inhalten mit Barrierefreiheits-`settingsenabled` falsch. Seitenzahlen in Fußzeilen werden vor dem Hauptinhalt und nicht am Ende gelesen. (GUIDES-27790)
+- In einigen Fällen ist bei der Veröffentlichung mit der nativen PDF-Engine v1 die Lesereihenfolge der Inhalte mit Barrierefreiheit `settingsenabled` falsch. Seitenzahlen in Fußzeilen werden vor dem Hauptinhalt und nicht am Ende gelesen. (GUIDES-27790)
 
 
 ## Übersetzung
 
 - Das Anwenden einer Grundlinie auf eine Zuordnung mit vielen Assets verzögert das Laden des Übersetzungsberichts für die ausgewählte Sprache, was manchmal zu einer Zeitüberschreitung der Anfrage führt, bevor der Bericht gerendert wird. (GUIDES-45508)
-- Sprachgruppen in der Registerkarte Übersetzung in den Workspace-Einstellungen werden nicht beibehalten, wenn der ausgewählte Sprachordner einen Code mit Trennzeichen für das Gebietsschema (z. B. `da-DK`) anstelle eines Unterstrichs (`da_dk`) verwendet. (GUIDES-37843)
+- Sprachgruppen auf der Registerkarte Übersetzung in den Workspace-Einstellungen werden nicht beibehalten, wenn der ausgewählte Sprachordner einen Code mit Trennzeichen für das Gebietsschema (z. B. `da-DK`) anstelle eines Unterstrichs (`da_dk`) verwendet. (GUIDES-37843)
 - Beim Starten einer Übersetzung mit einem XLIFF-Projekt wird ein leeres Projekt erstellt, das nie in den Status „In Bearbeitung“ wechselt. (GUIDES-51759)
-- Die `propagateVersionLabel` im globalen Ordnerprofil wird gelegentlich auf `false` zurückgesetzt, wenn ein Benutzer mit nur der Rolle Mitwirkende auf den Editor zugreift. (GUIDES-51870)
+- Die Einstellung `propagateVersionLabel` im globalen Ordnerprofil wird gelegentlich auf `false` zurückgesetzt, wenn ein Benutzer mit nur der Rolle Mitwirkende auf den Editor zugreift. (GUIDES-51870)
 
 ## Grundlinie
 
@@ -70,8 +70,13 @@ Erfahren Sie mehr [Upgrade-Anweisungen für Version 5.2.0 Service Pack 3](upgrad
 - Wenn ein Nicht-DITA-Asset, z. B. ein Bild, das von einer Nicht-UUID-Einrichtung zu einer UUID-Einrichtung migriert wurde, zurückgesetzt oder auf eine andere Version verzweigt wird, ändert sich seine UUUID. Vorhandene Verweise auf das Asset werden nicht mehr aufgelöst, und das Bild erscheint in den Themen, die darauf verweisen, beschädigt. (GUIDES-58414)
 - Durch die Installation des Experience Manager Guides Service Packs werden zuvor installierte externe Tools wie ACS Commons aus dem Abschnitt AEM **Tools** entfernt. (GUIDES-60365)
 
+## Sauerstoffanschluss
+
+- Beim Öffnen einer großen DITA-Zuordnung in Oxygen XML Author mithilfe des UUID AEM Guides-Connectors reagiert Oxygen nicht mehr und das Auschecken der Zuordnung dauert länger als erwartet. (GUIDES-13646)
+- Beim Erstellen einer Datei, die über den UUID AEM Guides-Connector in Oxygen XML Author geöffnet wurde, zeigt die Attributauswahl nur Attributwerte aus dem globalen Ordnerprofil an. Im Profil auf Ordnerebene definierte Werte, die auf den Ordner der Datei angewendet werden, werden nicht angezeigt. (GUIDES-62204)
+
 ## Bekannte Probleme
 
 Adobe hat die folgenden bekannten Probleme in Version 5.2.0 Service Pack 3 erkannt:
 
-- Nach der Installation des Service Packs schlägt die Validierung des Schematrons möglicherweise mit einer `NoClassDefFoundError` Ausnahme fehl, und Sie können keine Themen im Editor speichern. (GUIDES-60062)<br>**Problemumgehung:** Aktualisieren Sie das `com.adobe.fmdita.schematron-wrapper`-Bundle über die AEM Web Console (`/system/console/bundles`).
+- Nach der Installation des Service Packs schlägt die Schematron-Validierung möglicherweise mit einer `NoClassDefFoundError`-Ausnahme fehl, und Sie können keine Themen im Editor speichern. (GUIDES-60062)<br>**Problemumgehung:** Aktualisieren Sie das Bundle `com.adobe.fmdita.schematron-wrapper` über die AEM-Web-Konsole (`/system/console/bundles`).
